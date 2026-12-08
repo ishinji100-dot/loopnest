@@ -3,13 +3,8 @@ name: Android build
 on:
   push:
     branches: [main]
-    paths:
-      - 'LoopNest/**'
-      - '.github/workflows/android.yml'
+    tags: ['v*']
   workflow_dispatch:
-  push:
-    tags:
-      - 'v*'
 
 permissions:
   contents: write
